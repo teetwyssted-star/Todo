@@ -16,9 +16,9 @@ export const TaskForm = ({ onCreate }: TaskFormProps) => {
   };
   return (
     <div className="px-8">
-      <form onSubmit={createTask} className="w-full px-4 sm:px-8">
+      <form onSubmit={createTask} className="w-full">
         <div className="w-full h-[74px] rounded-[16px] bg-[#F4F8F5] border border-[#DCE9E2] mt-6 flex items-center gap-2 p-2">
-          <input id="new-task" required maxLength={160} value={title} onChange={handleTitleChange} placeholder="Plan this week’s projects" className="w-113.5 bg-[#FFFFFF] px-4 text-[#213D35] rounded-[12px]" />
+          <input id="new-task" required maxLength={160} value={title} onChange={handleTitleChange} placeholder="Plan this week’s projects" className="w-113.5 bg-[#FFFFFF] px-4 text-[#213D35] rounded-[12px] h-14" />
           <button type="submit" disabled={!title.trim()} className="shrink-0 bg-[#236B53] w-[105px] sm:w-[128px] h-[48px] rounded-[12px] text-white text-[12px] sm:text-[14px] font-semibold flex gap-2 items-center justify-center">
             <Plus />
             Add task
